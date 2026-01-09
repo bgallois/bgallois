@@ -25,6 +25,7 @@ I also actively contribute to open-source projects related to **science**, **dec
 - **DeepIris:** Deep learning model for iris and pupil segmentation.
 
 #### **Data Analysis**
+- **[cardio-rs](https://github.com/bgallois/cardio-rs):** HRV metrics from PPG/ECG Rust Crate. ![GitHub stars](https://img.shields.io/github/stars/bgallois/cardio-rs?style=social)
 - **[FastAnalyzer](https://github.com/FastTrackOrg/FastAnalyzer):** Software for analyzing FastTrack outputs. ![GitHub stars](https://img.shields.io/github/stars/FastTrackOrg/FastAnalyzer?style=social)
 - **[FastAnalysis](https://github.com/FastTrackOrg/FastAnalysis):** Python library to work with FastTrack data. ![GitHub stars](https://img.shields.io/github/stars/FastTrackOrg/FastAnalysis?style=social)
 - **[PeakPacer](https://github.com/bgallois/PeakPacer):** Web app for field testing CdA and optimizing power profiles for cyclists. ![GitHub stars](https://img.shields.io/github/stars/bgallois/PeakPacer?style=social)
