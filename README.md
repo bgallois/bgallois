@@ -1,14 +1,36 @@
 ### Introduction
 
-Hi, I'm Benjamin Gallois, a software engineer with a Ph.D. in physics. Over the past several years, I've focused on **scientific computing**, **low-level systems development**, **computer vision**, and **blockchain engineering**. I founded **Analyzable**, offering freelance services in **Rust**, **C++**, and **Python**, covering everything from prototyping to deployment.  
+Hi, I'm Benjamin Gallois, a research engineer with a Ph.D. in physics. My work spans **scientific computing**, **high-performance computing (HPC)**, **low-level systems development**, **computer vision**, and **computational structural biology**.
 
-I'm also the creator and maintainer of [FastTrack](https://github.com/FastTrackOrg), an open-source scientific tracking tool developed during my Ph.D. at [LJP](https://github.com/LJPZebra). Alongside FastTrack, I manage companion tools for **multi-object tracking** and **data analysis**. You can find out more about my work on [my website](https://www.gallois.cc).  
+I primarily work with **C++**, **Rust**, and **Python**, with a particular interest in numerical algorithms, parallel computing, GPU programming, and scientific software architecture.
+
+I'm also the creator and maintainer of [FastTrack](https://github.com/FastTrackOrg), an open-source multi-object tracking software developed during my Ph.D. at [LJP](https://github.com/LJPZebra). Alongside FastTrack, I maintain several companion tools for **multi-object tracking** and **data analysis**.
+
+You can find out more about my work on [my website](https://www.gallois.cc).
 
 ### What I'm Working On
 
-I am currently a **Research Engineer at CNRS (IMPMC, Sorbonne Université, MNHN)**, developing advanced software for **cryo-electron microscopy image analysis and molecular dynamics simulations**. My focus is on improving **scientific computing tools** in terms of **performance, robustness, usability, and maintainability**, contributing to **advances in structural biology and drug discovery**.  
+I'm currently a **Research Engineer at CNRS (IMPMC, Sorbonne Université, MNHN)**, leading the software development of **CryoMD**, a scientific software platform for studying the conformational heterogeneity of biomolecules using **cryo-electron microscopy (cryo-EM)**, **cryo-electron tomography (cryo-ET)**, and **molecular dynamics (MD)** simulations.
 
-I also actively contribute to open-source projects related to **science**, **decentralized technologies**, and **community-driven initiatives**, which are my passions. I enjoy exploring everything from **electronics** to **software systems**, and sharing my work openly.  
+My work includes:
+
+- Developing **MDSPACE** and **MDTOMO** workflows for molecular dynamics-based flexible fitting against experimental 2D images and 3D volumes.
+- Implementing an **OpenMM plugin** with custom molecular dynamics forces and **CUDA-accelerated kernels** for image-based flexible fitting.
+- Optimizing CPU and GPU performance for large-scale ensembles of independent molecular dynamics simulations.
+- Designing numerical algorithms for structural analysis and dimensionality reduction.
+- Building scientific visualization and interactive analysis tools using **Qt** and **VTK**.
+- Developing scalable workflows for **HPC clusters**, from job scheduling to software deployment.
+
+### Technical Interests
+
+- **Scientific computing:** numerical methods, molecular dynamics, image processing, and computational geometry.
+- **High-performance computing:** CUDA, OpenMP, GPU concurrency, and parallel algorithms.
+- **Software engineering:** modern C++, Rust, software architecture, build systems, testing, and cross-platform distribution.
+- **Scientific visualization:** interactive 2D and 3D visualization, computer vision, and exploratory data analysis.
+
+### Open Source
+
+I actively contribute to open-source projects related to scientific computing, decentralized technologies, and community-driven initiatives. I enjoy exploring everything from electronics to software systems and sharing my work openly.
 
 ### Projects
 
